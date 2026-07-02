@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #0a0a0b;
+  --color-graphite: #1c1d21;
+  --color-carbon: #2a2c31;
+  --color-bone: #f5f3ef;
+  --color-corsa: #c8152e;
+  --color-corsa-deep: #7a0f1d;
+  --color-gold: #b8a06a;
+  --color-hour: #1b2a4a;
+  --color-hour-light: #3a5a8c;
+
+  --font-display: "Unbounded", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  * {
+    @apply border-carbon;
+  }
+
+  html {
+    scroll-behavior: auto; /* Lenis owns smooth scroll; native smooth-behavior would fight it */
+  }
+
+  body {
+    @apply bg-obsidian text-bone antialiased;
+    font-family: var(--font-body);
+  }
+
+  ::selection {
+    background: var(--color-corsa);
+    color: var(--color-bone);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-corsa);
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
