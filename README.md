@@ -142,3 +142,4 @@ useGLTF.preload("/assets/models/car.glb");
 3. Reaproveite a lógica de `useScrollProgress()` do arquivo atual para animar intensidade de farol/lanterna, se o modelo tiver esses materiais nomeados.
 
 **Fontes de modelos:** Sketchfab (filtre por licença CC/downloadable), TurboSquid, CGTrader — sempre confira a licença antes de usar comercialmente. Não usar assets ou fotos de marcas reais (Ferrari, Lamborghini etc.) sem autorização.
+# projeto-caro
